@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#193F36">
+<meta name="color-scheme" content="dark">
+<title>蜂花棋</title>
+<link rel="preload" as="image" href="./art/canopy.webp">
+<link rel="preload" as="image" href="./art/ready.webp">
+<link rel="preload" as="image" href="./art/bud.webp">
+<link rel="stylesheet" href="./garden.css">
+<script defer src="./orchard.js"></script>
+<script defer src="./meadows.js"></script>
+<script defer src="./kit.js"></script>
+<script defer src="./chords.js"></script>
+<script defer src="./scene.js"></script>
+<script defer src="./match.js"></script>
+</head>
+<body>
+<div id="figures" hidden aria-hidden="true">
+<img id="fig-canopy" src="./art/canopy.webp" alt="" decoding="sync">
+<img id="fig-bud" src="./art/bud.webp" alt="" decoding="sync">
+<img id="fig-ready" src="./art/ready.webp" alt="" decoding="sync">
+<img id="fig-sun" src="./art/sun.webp" alt="" decoding="sync">
+<img id="fig-moon" src="./art/moon.webp" alt="" decoding="sync">
+<img id="fig-crown" src="./art/crown.webp" alt="" decoding="sync">
+<img id="fig-pip" src="./art/pip.webp" alt="" decoding="sync">
+<img id="fig-plum" src="./art/plum.webp" alt="" decoding="sync">
+</div>
+<main id="game">
+ <canvas id="wood" aria-hidden="true"></canvas>
+ <canvas id="play" tabindex="0" role="application" aria-label="蜂花棋。点花苞浇水；方向键预览，回车落子，退出键取消。"></canvas>
+ <div id="safe" aria-hidden="true"></div>
+ <div id="hud">
+  <div id="dayScore" class="side"><span>你</span><strong>0</strong></div>
+  <div id="nightScore" class="side"><span>月豆</span><strong>0</strong></div>
+  <div id="notice" role="status" aria-live="polite"><strong></strong><span></span></div>
+ </div>
+</main>
+<dialog id="sheet" aria-labelledby="caption"><div id="paper">
+ <header><h1 id="caption"></h1></header>
+ <div id="body"></div>
+ <footer></footer>
+</div></dialog>
+</body>
+</html>
